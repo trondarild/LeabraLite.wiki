@@ -1,0 +1,1 @@
+The choice module is based on the value accumulator presented in Balkenius et al 2020
