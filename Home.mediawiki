@@ -7,3 +7,6 @@ TODO: add documentation for modules, and examples:
 * [[ValenceLearningModule]]: increases weights of avoid or approach pathways for a set of properties based on positive and negative valence
 * [[BasalGangliaModule]]: simple BG module which control "gas", "break" for behaviours. Currently has only on/off behaviours, not graded responses
 * [[RuleModule]]: input-output mapping with definable weights which can be used to model rules for experimental tasks; use DendriteConnection to turn on and off rules
+===Black box modules===
+These modules do not use neurons and layers, and are to be seen as "black boxes" 
+* [[SpatialAttentionBBoxModule]]: switches between two "spatial indeces" and yields a "value" for each index
