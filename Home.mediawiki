@@ -2,11 +2,17 @@ Welcome to the LeabraLite wiki!
 
 ==Modules==
 TODO: add documentation for modules, and examples:
+* [[BasalGangliaModule]]: simple BG module which control "gas", "break" for behaviours. Currently has only on/off behaviours, not graded responses
 * [[ChoiceModule]]: integrates value for alternatives until a choice is made
 * [[EffortModule]]: recruits a neural population based on a control signal, to be directed at a population in need of extra excitation
-* [[ValenceLearningModule]]: increases weights of avoid or approach pathways for a set of properties based on positive and negative valence
-* [[BasalGangliaModule]]: simple BG module which control "gas", "break" for behaviours. Currently has only on/off behaviours, not graded responses
+* [[ModeModule]]: models a "mode" like a context
 * [[RuleModule]]: input-output mapping with definable weights which can be used to model rules for experimental tasks; use DendriteConnection to turn on and off rules
+* [[ThalamusModule]]: simple model of thalamus, to be connected with BasalGangliaModule
+* [[ValenceLearningModule]]: increases weights of avoid or approach pathways for a set of properties based on positive and negative valence
+* [[ValueAccumulatorModule]]: integrates value for alternatives until a choice is made. Part of choice module
 ===Black box modules===
 These modules do not use neurons and layers, and are to be seen as "black boxes" 
 * [[SpatialAttentionBBoxModule]]: switches between two "spatial indeces" and yields a "value" for each index
+
+===Templates===
+* [[ModuleTemplate]]
